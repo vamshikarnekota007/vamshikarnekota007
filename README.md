@@ -15,9 +15,12 @@ Aspiring Software Developer and GITAM Deemed University alumnus based in Bengalu
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** Java, Python, JavaScript, SQL
-- **Backend & AI:** FastAPI, Groq LLM, SQLite
-- **Web & Tools:** HTML, CSS, Git, GitHub
+| Languages | Backend & AI | Web & Tools |
+| :--- | :--- | :--- |
+| Java | FastAPI | HTML |
+| Python | Groq LLM | CSS |
+| JavaScript | SQLite | Git |
+| SQL | | GitHub |
 
 ---
 
