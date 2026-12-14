@@ -12,17 +12,17 @@ Aspiring Software Developer and GITAM Deemed University alumnus based in Bengalu
 - **[BasicCodesJava](https://github.com/vamshikarnekota007/BasicCodesJava)** — Structured collection of core **Java** programming exercises covering conditionals, loops, and algorithmic problem-solving.
 
 ---
-
 ### 🛠️ Tech Stack & Tools
 
-| Languages | Backend & AI | Web & Tools |
-| :--- | :--- | :--- |
-| Java | FastAPI | HTML |
-| Python | Groq LLM | CSS |
-| JavaScript | SQLite | Git |
-| SQL | | GitHub |
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Java, JavaScript (ES6+), Python, SQL |
+| **Backend** | Spring Boot, Node.js, Express.js, REST APIs |
+| **Frontend** | React.js, Tailwind CSS, HTML5, CSS3 |
+| **Databases** | PostgreSQL, MySQL, MongoDB |
+| **Tools & DevOps** | Git, GitHub, Postman |
 
----
+
 
 ### 🌱 Currently Focusing On
 
